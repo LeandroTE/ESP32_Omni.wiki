@@ -1,1 +1,2 @@
-Welcome to the ESP32_Omni wiki!
+This project has the goal to develop an autonomous robot for home security.
+
